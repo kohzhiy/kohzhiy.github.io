@@ -1,0 +1,51 @@
+:root {
+  /* color palette */
+  --faded-denim: #75889c;
+  --sky-mist: #b6c6d4;
+  --almond-milk: #e1dbd3;
+  --muted-rose: #baa49f;
+  --rose-quartz: #f2d1c8;
+
+  /* neutrals */
+  --porcelain: #fcfbfa;
+  --white: #ffffff;
+  --charcoal: #292b2e;
+  --graphite: #62656a;
+  --deep-denim: #52677e;
+
+  /* semantic colors */
+  --color-background: var(--porcelain);
+  --color-surface: var(--white);
+  --color-text: var(--charcoal);
+  --color-text-secondary: var(--graphite);
+  --color-accent: var(--deep-denim);
+  --color-accent-secondary: var(--muted-rose);
+  --color-highlight: var(--rose-quartz);
+  --color-border: var(--almond-milk);
+
+  /* typography */
+  --font-primary: "Inter", "Segoe UI", sans-serif;
+  --font-mono: "Consolas", monospace;
+
+  /* font sizes */
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-hero: clamp(3rem, 7vw, 6rem);
+
+  /* spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 4rem;
+  --space-2xl: 8rem;
+
+  /* layout */
+  --max-width: 1200px;
+
+  /* animation */
+  --transition: 250ms ease;
+}

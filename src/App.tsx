@@ -1,17 +1,20 @@
+import Navbar from './components/Navbar'
 import './App.css'
 
 function App() {
   return (
-    <main>
-      <h1> This is Eleanor. </h1>
-      <h2> I'm a senior at Hope College majoring in Computer Science, with minors in Data Science and Mathematics.</h2>
-      <p> 
-        put what my goals are...?
-      </p>
+    <>
+      <Navbar />
 
-      <button>View My Projects!</button>
+      <main id="home">
+        <h1>This is Eleanor.</h1>
 
-    </main>
+        <p>
+          I'm a Computer Science student at Hope College
+          with minors in Data Science and Mathematics.
+        </p>
+      </main>
+    </>
   )
 }
 
