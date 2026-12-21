@@ -50,7 +50,7 @@ function FlowerCanvas() {
 
     // canvas configuration
     const size = 1000
-    const scale = 340
+    const scale = 300
     const numberOfPoints = 1000
 
     // flower configuration
