@@ -1,4 +1,5 @@
 import Navbar from './components/Navbar'
+import Hero from './sections/Hero'
 import './App.css'
 
 function App() {
@@ -6,13 +7,8 @@ function App() {
     <>
       <Navbar />
 
-      <main id="home">
-        <h1>This is Eleanor.</h1>
-
-        <p>
-          I'm a Computer Science student at Hope College
-          with minors in Data Science and Mathematics.
-        </p>
+      <main>
+        <Hero />
       </main>
     </>
   )

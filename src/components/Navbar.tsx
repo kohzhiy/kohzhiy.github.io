@@ -8,10 +8,10 @@ function Navbar() {
                     eleanor<span>.</span>
                 </a>
                 <ul className="navbar-links">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#work">Work</a></li>
-                    <li><a href="#playground">Playground</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#about">about</a></li>
+                    <li><a href="#work">work</a></li>
+                    <li><a href="#playground">playground</a></li>
+                    <li><a href="#contact">contact</a></li>
                 </ul>
             </nav>
         </header>

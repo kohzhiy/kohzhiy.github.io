@@ -1,0 +1,23 @@
+.flower-canvas {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  aspect-ratio: 1;
+}
+
+.animation-toggle {
+  background: none;
+  border: none;
+  color: var(--color-text-secondary);
+
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+
+  padding: 0.5rem;
+  transition: color var(--transition);
+}
+
+.animation-toggle:hover {
+  color: var(--deep-rose);
+}

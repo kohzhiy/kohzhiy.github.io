@@ -1,0 +1,10 @@
+.name-accent {
+  color: var(--antique-rose);
+  font-style: normal;
+  font-weight: 400;
+  transition: color 0.5s ease;
+}
+
+.name-accent:hover {
+  color: var(--deep-rose);
+}

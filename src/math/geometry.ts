@@ -1,0 +1,22 @@
+export interface Point {
+    x: number
+    y: number
+}
+
+export function polarToCartesian (
+    r: number,
+    theta: number
+): Point {
+    return {
+        x: r * Math.cos(theta),
+        y: r * Math.sin(theta),
+    }
+}
+
+export function lerp(
+    current: number,
+    target: number,
+    factor: number  
+): number {
+    return current + (target - current) * factor
+}
