@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { languages, type Language } from '../data/languages'
-import { sakuraConfig } from '../data/flowerConfigs'
+import { flowerConfigs, sakuraConfig } from '../data/flowerConfigs'
 import FlowerCanvas from '../components/flowers/FlowerCanvas'
 import './Hero.css'
 
@@ -8,6 +8,8 @@ function Hero() {
   const [language, setLanguage] = useState<Language>('en')
 
   const currentLanguage = languages[language]
+
+  const selectedFlower = flowerConfigs[currentLanguage.flower] ?? sakuraConfig
 
   return (
     <section className="hero" id="home">
@@ -49,10 +51,10 @@ function Hero() {
       </div>
 
       <div className="hero-visual">
-        <FlowerCanvas config={sakuraConfig} />
+        <FlowerCanvas config={selectedFlower} />
 
         <p className="flower-equation">
-            桜 - Sakura
+            {currentLanguage.flowerName} - {currentLanguage.flower} 
         </p>
       </div>
 

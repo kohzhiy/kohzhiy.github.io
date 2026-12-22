@@ -8,7 +8,7 @@ export const languages = {
         flowerName: "Bluebell",
         color: "var(--faded-denim)",
     },
-    jp: {
+    ja: {
         label: "日本語",
         greeting: "初めまして、",
         name: "エレノア",
@@ -26,7 +26,7 @@ export const languages = {
         flowerName: "兰花",
         color: "var(--muted-rose)",
     },
-    kr: {
+    ko: {
         label: "한국어",
         greeting: "안녕하세요, ",
         name: "엘라노어",
@@ -35,7 +35,9 @@ export const languages = {
         flowerName: "무궁화",
         color: "var(--antique-rose)",
     }
-}
+} as const
 
 export type Language = keyof typeof languages
+
+export type FlowerType = (typeof languages)[Language]['flower']
 

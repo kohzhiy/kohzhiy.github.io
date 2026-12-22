@@ -1,5 +1,7 @@
 import type { FlowerConfig } from "../types/flower";
 import { createSakuraPath } from "../math/sakura";
+import { createHibiscusPath } from "../math/hibiscus";
+import type { FlowerType } from "./languages";
 
 export const sakuraConfig: FlowerConfig = {
     createPath: createSakuraPath,
@@ -21,4 +23,31 @@ export const sakuraConfig: FlowerConfig = {
     mouseRotationStrength: 0.20,
     mouseSpacingStrength: 0.004,
     smoothingSpeed: 4
+}
+
+export const hibiscusConfig: FlowerConfig = {
+    createPath: createHibiscusPath,
+
+    primaryColor: '--deep-rose',
+    secondaryColor: '--antique-rose',
+
+    scale: 300,
+    layers: 3,
+    scaleStep: 0.04,
+    rotationStep: 0.015,
+
+    breathingAmplitude: 0.03,
+    breathingSpeed: 0.65,
+    rotationAmplitude: 0.025,
+    rotationSpeed: 0.5,
+    phaseShift: 0.2,
+
+    mouseRotationStrength: 0.20,
+    mouseSpacingStrength: 0.004,
+    smoothingSpeed: 4
+}
+
+export const flowerConfigs: Partial<Record<FlowerType, FlowerConfig>> = {
+    sakura: sakuraConfig,
+    hibiscus: hibiscusConfig,
 }
