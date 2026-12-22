@@ -1,9 +1,13 @@
 import React, { useEffect, useRef, useState } from 'react'
-import { sakura } from '../../math/sakura'
+import type { FlowerConfig } from '../../types/flower'
 import { lerp } from '../../math/geometry'
 import './FlowerCanvas.css'
 
-function FlowerCanvas() {
+interface FlowerCanvasProps {
+    config: FlowerConfig
+}
+
+function FlowerCanvas({config}: FlowerCanvasProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null)
 
   const [paused, setPaused] = useState(() =>
@@ -50,27 +54,21 @@ function FlowerCanvas() {
 
     // canvas configuration
     const size = 1000
-    const scale = 300
-    const numberOfPoints = 1000
-
-    // flower configuration
-    const layers = 16
-    const scaleStep = 0.045
-    const rotationStep = 0.055
-
-    // animation configuration
-    const breathingAmplitude = 0.025
-    const breathingSpeed = 0.7
-
-    const rotationAmplitude = 0.030
-    const rotationSpeed = 0.6
-
-    const phaseShift = 0.15
-
-    // interaction configuration
-    const mouseRotationStrength = 0.20
-    const mouseSpacingStrength = 0.004
-    const smoothingSpeed = 4
+    const {
+        createPath,
+        scale,
+        layers,
+        scaleStep,
+        rotationStep,
+        breathingAmplitude,
+        breathingSpeed,
+        rotationAmplitude,
+        rotationSpeed,
+        phaseShift,
+        mouseRotationStrength,
+        mouseSpacingStrength,
+        smoothingSpeed,
+    } = config
 
     canvas.width = size
     canvas.height = size
@@ -79,32 +77,14 @@ function FlowerCanvas() {
     const styles = getComputedStyle(canvas)
 
     const primaryColor = styles
-      .getPropertyValue('--antique-rose')
-      .trim()
+    .getPropertyValue(config.primaryColor)
+    .trim()
 
     const secondaryColor = styles
-      .getPropertyValue('--dusty-rose')
-      .trim()
+    .getPropertyValue(config.secondaryColor)
+    .trim()
 
-    // calculate the flower geometry once
-    const flowerPath = new Path2D()
-
-    for (let i = 0; i <= numberOfPoints; i++) {
-      const theta = (i / numberOfPoints) * 2 * Math.PI
-
-      const point = sakura(theta)
-
-      const x = point.x * scale
-      const y = point.y * scale
-
-      if (i === 0) {
-        flowerPath.moveTo(x, y)
-      } else {
-        flowerPath.lineTo(x, y)
-      }
-    }
-
-    flowerPath.closePath()
+    const flowerPath = createPath(scale)
 
     // render a single frame
     const draw = (time: number) => {
@@ -210,7 +190,7 @@ function FlowerCanvas() {
     return () => {
       cancelAnimationFrame(animationId)
     }
-  }, [paused])
+  }, [paused, config])
 
   return (
     <>

@@ -1,4 +1,4 @@
-import  {polarToCartesian, type Point} from './geometry'
+import  {polarToCartesian, createCurvePath, type Point} from './geometry'
 
 export function sakura(theta: number): Point {
     const r = 
@@ -7,4 +7,8 @@ export function sakura(theta: number): Point {
     0.15 * Math.cos(10 * theta)
 
     return polarToCartesian(r, theta)
+}
+
+export function createSakuraPath(scale: number): Path2D {
+    return createCurvePath(sakura, scale)
 }

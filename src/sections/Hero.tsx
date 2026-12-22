@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { languages, type Language } from '../data/languages'
+import { sakuraConfig } from '../data/flowerConfigs'
 import FlowerCanvas from '../components/flowers/FlowerCanvas'
 import './Hero.css'
 
@@ -48,7 +49,7 @@ function Hero() {
       </div>
 
       <div className="hero-visual">
-        <FlowerCanvas />
+        <FlowerCanvas config={sakuraConfig} />
 
         <p className="flower-equation">
             桜 - Sakura
