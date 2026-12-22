@@ -95,7 +95,7 @@ function FlowerCanvas({config}: FlowerCanvasProps) {
       // set up coordinate system
       ctx.translate(size / 2, size / 2)
       ctx.scale(1, -1)
-      ctx.rotate(Math.PI / 2)
+      ctx.rotate(Math.PI / 2 + (config.baseRotation ?? 0))
 
       // gentle overall rotation
       const sway = 0.045 * Math.sin(time * 0.35)

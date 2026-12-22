@@ -2,6 +2,7 @@ import type { FlowerConfig } from "../types/flower";
 import { createSakuraPath } from "../math/sakura";
 import { createHibiscusPath } from "../math/hibiscus";
 import type { FlowerType } from "./languages";
+import { createBluebellPath } from "../math/bluebell";
 
 export const sakuraConfig: FlowerConfig = {
     createPath: createSakuraPath,
@@ -47,7 +48,33 @@ export const hibiscusConfig: FlowerConfig = {
     smoothingSpeed: 4
 }
 
+export const bluebellConfig: FlowerConfig = {
+    createPath: createBluebellPath,
+
+    primaryColor: '--faded-denim',
+    secondaryColor: '--sky-mist',
+
+    scale: 280,
+    layers: 3,
+    scaleStep: 0.04,
+    rotationStep: 0.015,
+
+    breathingAmplitude: 0.03,
+    breathingSpeed: 0.65,
+    rotationAmplitude: 0.025,
+    rotationSpeed: 0.5,
+    phaseShift: 0.2,
+
+    mouseRotationStrength: 0.20,
+    mouseSpacingStrength: 0.004,
+    smoothingSpeed: 4,
+
+    baseRotation: Math.PI / 10
+}
+
+
 export const flowerConfigs: Partial<Record<FlowerType, FlowerConfig>> = {
     sakura: sakuraConfig,
     hibiscus: hibiscusConfig,
+    bluebell: bluebellConfig,
 }

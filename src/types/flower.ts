@@ -23,4 +23,6 @@ export interface FlowerConfig {
     mouseRotationStrength: number
     mouseSpacingStrength: number
     smoothingSpeed: number 
+
+    baseRotation?: number
 }
