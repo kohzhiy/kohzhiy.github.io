@@ -46,9 +46,8 @@ function Hero() {
         </h1>
 
         <p className="hero-description">
-          I'm a senior studying Computer Science 
-          with minors in Data Science, Mathematics, and Japanese, who loves
-          transforming data into useful information. 
+          I enjoy creating new applications, uncovering stories hidden in data, 
+          and exploring how technology can be used to improve peoples' lives! 
         </p>
 
         <div className="language-selector">
@@ -77,7 +76,7 @@ function Hero() {
         <FlowerCanvas config={selectedFlower} />
 
         <p className="flower-equation">
-            {currentLanguage.flowerName} - {currentLanguage.flower} 
+            {currentLanguage.displayNum} | {currentLanguage.flowerName} 
         </p>
       </div>
 
