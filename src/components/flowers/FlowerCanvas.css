@@ -4,6 +4,7 @@
   max-width: 500px;
   height: auto;
   aspect-ratio: 1;
+  margin-bottom: -40px;
 }
 
 .animation-toggle {
@@ -20,4 +21,10 @@
 
 .animation-toggle:hover {
   color: var(--deep-rose);
+}
+
+@media (max-width: 768px) {
+  .flower-canvas {
+    margin-bottom: -15px;
+  }
 }
