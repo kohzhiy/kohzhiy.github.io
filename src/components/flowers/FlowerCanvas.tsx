@@ -208,7 +208,7 @@ function FlowerCanvas({config}: FlowerCanvasProps) {
         className="animation-toggle"
         onClick={() => setPaused(!paused)}
       >
-        {paused ? 'play' : 'pause'}
+        {paused ? '▷' : 'Ⅱ'}
       </button>
     </>
   )
