@@ -33,14 +33,14 @@ export const photos: Photo[] = [
         src: orchestra,
         alt: 'A photo of Eleanor perfoming the cello with the Hope College Orchestra',
         caption: 'I\'m also involved in the orchestra!',
-        rotation: 6
+        rotation: -8
     },
     {
         id: 4,
         src: travelKor,
         alt: 'A picture of a lake with a bridge and part of the Gyeongbokgung Palace in the distance',
         caption: 'I also really love traveling...',
-        rotation: -5
+        rotation: 10
     },
     {
         id: 5,
@@ -54,6 +54,6 @@ export const photos: Photo[] = [
         src: travelJap,
         alt: 'A picture of 海鮮丼 (kaisendon / seafood bowl) taken in 北海道 (Hokkaido)',
         caption: 'I especially love seafood!',
-        rotation: -5
+        rotation: 7
     },
 ]

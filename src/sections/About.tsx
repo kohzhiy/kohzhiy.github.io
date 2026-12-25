@@ -44,7 +44,7 @@ function About() {
                     <p className='about-description'>
                         When I'm not sitting at my desk in front of my computer, I'm probably trying
                         to learn a new language, battling monsters in the fields of Hyrule, or 
-                        reading comics.
+                        researching my next travel destination.
                     </p>                    
                 </section>                        
             </div>
