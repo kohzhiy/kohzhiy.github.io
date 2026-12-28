@@ -37,6 +37,7 @@
   --text-xl: 1.5rem;
   --text-2xl: 2rem;
   --text-hero: clamp(3rem, 7vw, 6rem);
+  --text-heading: clamp(2.8rem, 5vw, 5rem);
 
   /* spacing */
   --space-xs: 0.5rem;

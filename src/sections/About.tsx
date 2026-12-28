@@ -16,7 +16,7 @@ function About() {
 
                     <p className='about-description'>
                         I grew up in Kuala Lumpur, Malaysia, surrounded by skyscrapers and a vibrant 
-                        mix of cultures. Being immersed in such diversityinspired me to find meaningful 
+                        mix of cultures. Being immersed in such diversity inspired me to find meaningful 
                         ways to connect with others through different languages, cultures, and perspectives.
                     </p>
                 </section>
