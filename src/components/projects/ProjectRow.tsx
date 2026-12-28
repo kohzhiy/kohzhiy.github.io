@@ -72,9 +72,28 @@ function ProjectRow({
                         </div>
 
                         <div className="project-links">
-                            {/* Optional links */}
-                        </div>
+                            {project.gitUrl && (
+                                <a
+                                    className="project-link"
+                                    href={project.gitUrl}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    GitHub ↗
+                                </a>
+                            )}
 
+                            {project.liveUrl && (
+                                <a
+                                    className="project-link"
+                                    href={project.liveUrl}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Website ↗
+                                </a>
+                            )}
+                        </div>
                     </div>
                 </div>
             </div>

@@ -16,6 +16,7 @@ export const projects: Project[] = [
         year: 2026,
         role: "Frontend Developer",
         featured: false,
+        liveUrl: 'https://www.westmichiganwalleyeclub.org/',
     },  
     {
         id: 2,
@@ -36,6 +37,7 @@ export const projects: Project[] = [
         year: 2026,
         role: "Team Lead & Full-Stack Developer Intern",
         featured: true,
+        gitUrl: 'https://github.com/kohzhiy/pd_connect_app_summary'
     },  
     {
         id: 3,
@@ -73,6 +75,7 @@ export const projects: Project[] = [
         year: 2026,
         role: "Team Lead & Full-Stack Developer",
         featured: true,
+        gitUrl: 'https://github.com/kohzhiy/scheduling-advisor',
     },    
     {
         id: 5,

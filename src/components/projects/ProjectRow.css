@@ -132,14 +132,14 @@
 .project-link {
     font-family: var(--font-mono);
     font-size: var(--text-sm);
-    color: var(--deep-rose);
+    color: var(--color-text);
     text-decoration: none;
 
     transition: color 0.3s ease;
 }
 
 .project-link:hover {
-    color: var(--color-text);
+    color: var(--color-accent);
     text-decoration: underline;
     text-underline-offset: 5px;
 }
