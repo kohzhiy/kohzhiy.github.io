@@ -1,0 +1,128 @@
+.contact {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: var(--space-2xl) var(--space-lg);
+
+    min-height: 65vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: var(--space-lg);
+}
+
+.contact-heading {
+    font-size: var(--text-heading);
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: -0.05em;
+}
+
+.contact-heading span {
+    color: var(--deep-rose);
+}
+
+.contact-description {
+    max-width: 480px;
+    font-size: var(--text-lg);
+    line-height: 1.8;
+    color: var(--color-text-secondary);
+}
+
+.contact-email-group {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.contact-email {
+    font-size: clamp(1.5rem, 3vw, 3rem);
+    font-weight: 400;
+    letter-spacing: -0.04em;
+
+    transition: color 0.3s ease;
+}
+
+.contact-email:hover {
+    color: var(--deep-rose);
+}
+
+.copy-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    border: none;
+    padding: 8px;
+
+    color: var(--color-text-secondary);
+    cursor: pointer;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.copy-button:hover:not(:disabled) {
+    color: var(--deep-rose);
+    transform: translateY(-2px);
+}
+
+.copy-button:active:not(:disabled) {
+    transform: scale(0.9);
+}
+
+.copy-button.is-copied {
+    color: var(--dark-denim);
+    cursor: default;
+}
+
+.copy-button:focus-visible {
+    outline: 1px solid var(--deep-rose);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .copy-button {
+        transition: none;
+    }
+}
+
+@keyframes checkAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.6);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .copy-button.is-copied svg {
+        animation: checkAppear 0.3s ease;
+    }
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-lg);
+}
+
+.contact-link {
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+
+    transition: color 0.3s ease;
+}
+
+.contact-link:hover {
+    color: var(--faded-denim);
+}
