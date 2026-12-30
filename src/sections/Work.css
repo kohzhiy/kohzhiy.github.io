@@ -76,3 +76,19 @@
     outline: 1px solid var(--deep-rose);
     outline-offset: 4px;
 }
+
+@media ( max-width: 768px) {
+    .work {
+        width: 100%;
+        padding: var(--space-xl) var(--space-md);
+    }
+
+    .work-heading {
+        font-size: clamp(2.5rem, 9vw, 3.5rem);
+        margin-bottom: var(--space-lg);
+    }
+
+    .project-list {
+        width: 100%;
+    }
+}
