@@ -346,7 +346,7 @@ function BouquetCanvas() {
             -0.6
         )
 
-        drawFlower(sakuraConfig, sakuraPosition.x, sakuraPosition.y, 125, -0.15, 5)
+        drawFlower(sakuraConfig, sakuraPosition.x, sakuraPosition.y, 125, -0.15, 16)
 
         drawFlower(
             bluebellConfig,
