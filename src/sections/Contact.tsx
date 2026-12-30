@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Copy, Check } from 'lucide-react'
 import './Contact.css'
+import BouquetCanvas from '../components/flowers/BouquetCanvas'
 
 function Contact() {
     const [copied, setCopied] = useState(false)
@@ -75,7 +76,7 @@ function Contact() {
                     GitHub ↗
                 </a>
             </div>
-
+            <BouquetCanvas />
         </section>
     )
 }

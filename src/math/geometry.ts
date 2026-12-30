@@ -56,3 +56,16 @@ export function rotatePoint(
         y: point.x * Math.sin(angle) + point.y * Math.cos(angle)
     }
 }
+
+export function transformPoint(
+    point: Point,
+    origin: Point,
+    angle: number
+): Point {
+    const rotated = rotatePoint(point, angle)
+
+    return {
+        x: origin.x + rotated.x,
+        y: origin.y - rotated.y
+    }
+}
