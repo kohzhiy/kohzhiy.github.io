@@ -3,6 +3,13 @@ export interface Point {
     y: number
 }
 
+export interface BezierCurve {
+    start: Point
+    control1: Point
+    control2: Point
+    end: Point
+}
+
 export function polarToCartesian (
     r: number,
     theta: number
@@ -68,4 +75,27 @@ export function transformPoint(
         x: origin.x + rotated.x,
         y: origin.y - rotated.y
     }
+}
+
+export function getBezierPoint(
+    curve: BezierCurve,
+    t: number
+): Point {
+    const u = 1 - t
+
+    const { start, control1, control2, end } = curve
+
+    const x =
+        Math.pow(u, 3) * start.x +
+        3 * Math.pow(u, 2) * t * control1.x +
+        3 * u * Math.pow(t, 2) * control2.x +
+        Math.pow(t, 3) * end.x
+
+    const y = 
+        Math.pow(u, 3) * start.y +
+        3 * Math.pow(u, 2) * t * control1.y +
+        3 * u * Math.pow(t, 2) * control2.y +
+        Math.pow(t, 3) * end.y
+
+    return { x, y }
 }
