@@ -39,7 +39,7 @@ function Work() {
         <section className="work" id="work" ref={workRef}>
 
             <h2 className="work-heading">
-                Selected work
+                Selected work<span>.</span>
             </h2>
 
             <div className="project-list">

@@ -5,6 +5,7 @@ import About from './sections/About'
 import Work from './sections/Work'
 import Contact from './sections/Contact'
 import Footer from './components/footer/Footer'
+import Garden from './sections/Garden'
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
         <Hero />
         <About/>      
         <Work />
+        <Garden />
         <Contact />
       </main>
 

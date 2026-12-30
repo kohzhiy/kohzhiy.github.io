@@ -1,0 +1,43 @@
+.garden {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: var(--space-2xl) var(--space-lg);
+
+    min-height: 65vh;
+
+    display: grid;
+    place-items: center;
+}
+
+.garden-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--space-lg);
+}
+
+.garden-heading {
+    font-size: var(--text-heading);
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: -0.05em;
+}
+
+.garden-heading span {
+    color: var(--faded-denim);
+}
+
+.garden-description {
+    max-width: 480px;
+    font-size: var(--text-lg);
+    line-height: 1.8;
+    color: var(--color-text-secondary);
+}
+
+.garden-in-progress {
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    line-height: 1.8;
+    color: var(--dark-denim);
+}
